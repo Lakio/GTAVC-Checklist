@@ -2,6 +2,8 @@
 
 Checklist du 100 % de **GTA Vice City** (version PC classique), avec une carte interactive.
 
+**[⬇ Télécharger GTAVC_Checklist.exe](https://github.com/Lakio/GTAVC-Checklist/releases/latest/download/GTAVC_Checklist.exe)**. C'est un fichier unique qui fonctionne sans Python. Toutes les versions sont sur la [page des releases](https://github.com/Lakio/GTAVC-Checklist/releases). Le launcher [GTA Checklist](https://github.com/Lakio/GTA-Checklist-Launcher) peut aussi la télécharger et la mettre à jour.
+
 ## Ce que l'appli suit (178 éléments, soit les 154 points de progression du jeu)
 
 - **Histoire** : les missions classées par contact, de Ken Rosenberg à « Keep Your Friends Close... ».
@@ -39,6 +41,7 @@ Tu peux cocher ou décocher un élément à la main avec un clic droit. Ce régl
 
 ## Lancer
 
+- Version .exe : [télécharge `GTAVC_Checklist.exe`](https://github.com/Lakio/GTAVC-Checklist/releases/latest/download/GTAVC_Checklist.exe) et lance-le.
 - Depuis les sources : `Lancer.bat`. Au premier lancement, il crée l'environnement Python.
 - Pour créer un exécutable : `build_exe.bat`, qui produit `dist\GTAVC_Checklist.exe`.
 
